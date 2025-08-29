@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-decoration: none;
+  list-style: none;
+  text-transform: capitalize;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0px 100px;
+  height: 100px;
+}
+.logo {
+  font-size: 32px;
+  font-weight: 600;
+  color: #333;
+}
+
+.nav-links {
+  display: flex;
+}
+
+.nav-links li {
+  padding: 0px 40px;
+  text-transform: capitalize;
+}
+.nav-links li a {
+  color: #434242;
+  transition: all ease 0.3s;
+}
+
+.icons {
+  display: flex;
+  gap: 30px;
+  font-size: 20px;
+}
+
+#drb {
+  color: purple;
+}
+#hero-part1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10vh 9vw;
+}
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+h1 {
+  font-size: 4.3vw;
+  line-height: 90px;
+  font-weight: 500;
+}
+p {
+  font-weight: 400;
+}
+#exp {
+  color: purple;
+}
+input {
+  padding: 12px 28px;
+  outline: none;
+  border: 1px solid #ccc;
+}
+
+.inp {
+  width: fit-content;
+  width: 350px;
+  background-color: purple;
+}
+.inp a {
+  font-size: 14px;
+  color: white;
+}
+
+span {
+  color: black;
+  font-weight: 600;
+}
